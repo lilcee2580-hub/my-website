@@ -1,0 +1,1128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | St. Mary's BUJUUKO Secondary School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<style>
+/* MOVING ABOUT PAGE BACKGROUND */
+.about-banner {
+    position: relative;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    color: white;
+    background: #071d3b;
+}
+
+.banner-slides {
+    position: absolute;
+    inset: 0;
+}
+
+.banner-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: bannerFade 20s infinite;
+}
+
+.banner-slide:nth-child(1) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.22\ AM\ \(4\).jpeg");
+    animation-delay: 0s;
+}
+
+.banner-slide:nth-child(2) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.22\ AM\ \(5\).jpeg");
+    animation-delay: 5s;
+}
+
+.banner-slide:nth-child(3) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.23\ AM\ \(2\).jpeg");
+    animation-delay: 10s;
+}
+
+.banner-slide:nth-child(4) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.23\ AM\ \(2\).jpeg");
+    animation-delay: 15s;
+}
+
+@keyframes bannerFade {
+    0% { opacity: 0; transform: scale(1); }
+    5% { opacity: 1; }
+    23% { opacity: 1; transform: scale(1.08); }
+    28% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(7, 29, 59, .88),
+        rgba(18, 59, 112, .55)
+    );
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    padding: 60px 20px;
+}
+
+.banner-content h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin-bottom: 18px;
+}
+
+.banner-content p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .about-banner {
+        min-height: 380px;
+    }
+}
+</style>
+
+<section class="about-banner">
+    <div class="banner-slides">
+        <div class="banner-slide"></div>
+        <div class="banner-slide"></div>
+        <div class="banner-slide"></div>
+        <div class="banner-slide"></div>
+    </div>
+
+    <div class="banner-overlay"></div>
+
+    <div class="banner-content">
+        <h1>Discover St. Mary's bujuuko</h1>
+        <p>
+            Building knowledge, inspiring excellence and preparing
+            students for a brighter future.
+        </p>
+    </div>
+</section>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #eef3fa;
+    color: #172b46;
+    overflow-x: hidden;
+}
+
+:root {
+    --blue: #123b70;
+    --dark: #071d3b;
+    --gold: #e8c66a;
+    --light: #eef3fa;
+    --white: #ffffff;
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 17px 7%;
+    background: rgba(7,29,59,0.98);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    box-shadow: 0 4px 20px #0002;
+}
+
+.logo {
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    color: var(--gold);
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+nav .apply {
+    background: var(--gold);
+    color: var(--dark);
+    padding: 12px 16px;
+    border-radius: 5px;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* PAGE BANNER */
+
+.banner {
+    min-height: 440px;
+    background:
+    linear-gradient(
+        rgba(4,22,49,.65),
+        rgba(4,22,49,.85)
+    ),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=2000&q=85")
+    center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.banner-content {
+    animation: appear 1.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.banner small {
+    color: var(--gold);
+    font-weight: 800;
+    letter-spacing: 5px;
+}
+
+.banner h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 20px 0;
+}
+
+.banner p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* GENERAL */
+
+section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading small {
+    color: #a27a20;
+    letter-spacing: 3px;
+    font-weight: 800;
+    font-size: 11px;
+}
+
+.section-heading h2 {
+    color: var(--blue);
+    font-size: clamp(25px,4vw,36px);
+    margin: 15px 0;
+}
+
+.section-heading p {
+    max-width: 720px;
+    margin: auto;
+    color: #68788f;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    background: white;
+}
+
+.intro-image {
+    height: 450px;
+    border-radius: 12px;
+    background:
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1100&q=85")
+    center/cover;
+    box-shadow: 13px 13px 0 var(--gold);
+}
+
+.intro-text small {
+    color: #a27a20;
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.intro-text h2 {
+    color: var(--blue);
+    font-size: 32px;
+    line-height: 1.4;
+    margin: 18px 0;
+}
+
+.intro-text p {
+    color: #68788f;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 17px;
+}
+
+/* SCHOOL MESSAGE */
+
+.school-message {
+    background: linear-gradient(120deg,#071d3b,#1456a0,#2879bd);
+    background-size: 300% 300%;
+    animation: colorMove 12s ease infinite;
+    text-align: center;
+    color: white;
+}
+
+@keyframes colorMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.school-message h2 {
+    max-width: 900px;
+    margin: auto auto 20px;
+    font-size: clamp(25px,4vw,38px);
+    line-height: 1.5;
+}
+
+.school-message h2 span {
+    color: var(--gold);
+}
+
+.school-message p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 2;
+    color: #e4edf9;
+}
+
+/* VISION AND MISSION */
+
+.vision-section {
+    background: #eaf0f9;
+}
+
+.vision-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.vision-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    border-top: 5px solid var(--gold);
+    box-shadow: 0 8px 25px #0000000c;
+    transition: .4s;
+}
+
+.vision-card:hover {
+    transform: translateY(-8px);
+}
+
+.vision-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.vision-card h3 {
+    color: var(--blue);
+    font-size: 22px;
+    margin-bottom: 17px;
+}
+
+.vision-card p {
+    color: #68788f;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* CORE VALUES */
+
+.values {
+    background: white;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 23px;
+}
+
+.value-card {
+    background: #f3f6fb;
+    text-align: center;
+    padding: 33px 22px;
+    border-radius: 12px;
+    transition: .4s;
+    border-bottom: 4px solid var(--gold);
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px #0002;
+}
+
+.value-card .icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.value-card h3 {
+    color: var(--blue);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    color: #68788f;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* STUDENT DEVELOPMENT */
+
+.development {
+    background: #eaf0f9;
+}
+
+.development-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.development-image {
+    height: 420px;
+    border-radius: 12px;
+    background:
+    url("https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1100&q=85")
+    center/cover;
+}
+
+.development-text h2 {
+    color: var(--blue);
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+.development-text p {
+    font-size: 13px;
+    color: #68788f;
+    line-height: 2;
+    margin-bottom: 17px;
+}
+
+.development-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.development-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #d4deed;
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.development-list li span {
+    color: #b18a30;
+    margin-right: 10px;
+}
+
+/* PARENT SECTION */
+
+.parents {
+    background:
+    linear-gradient(rgba(7,29,59,.93),rgba(7,29,59,.93)),
+    url("https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1800&q=85")
+    center/cover fixed;
+    color: white;
+    text-align: center;
+}
+
+.parents h2 {
+    font-size: clamp(26px,4vw,38px);
+    max-width: 850px;
+    margin: auto auto 20px;
+    line-height: 1.5;
+}
+
+.parents h2 span {
+    color: var(--gold);
+}
+
+.parents p {
+    max-width: 800px;
+    margin: auto auto 28px;
+    font-size: 14px;
+    line-height: 2;
+    color: #e0e9f5;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 15px 24px;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 11px;
+    border-radius: 5px;
+    margin: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+}
+
+.gold-btn {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+.white-btn {
+    color: white;
+    border: 2px solid white;
+}
+
+/* FOOTER */
+
+footer {
+    background: #071d3b;
+    padding: 55px 8% 25px;
+    color: white;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 35px;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+footer p,
+footer a {
+    color: #d4dfed;
+    font-size: 12px;
+    line-height: 2.2;
+    text-decoration: none;
+}
+
+footer a {
+    display: block;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    border-top: 1px solid #34516f;
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 22px;
+    font-size: 11px;
+    color: #b9c8d9;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 2000;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    border-radius: 40px;
+    font-size: 12px;
+    font-weight: 800;
+    box-shadow: 0 5px 20px #0004;
+    transition: .3s;
+}
+
+.whatsapp:hover {
+    transform: translateY(-5px);
+}
+
+/* BACK TO TOP */
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    z-index: 2000;
+    background: var(--gold);
+    color: var(--dark);
+    border: none;
+    padding: 13px 17px;
+    border-radius: 30px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--dark);
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .introduction,
+    .development-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width:550px) {
+
+    section {
+        padding: 60px 6%;
+    }
+
+    .banner {
+        min-height: 380px;
+    }
+
+    .intro-image,
+    .development-image {
+        height: 300px;
+    }
+
+    .vision-grid,
+    .values-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-text h2 {
+        font-size: 27px;
+    }
+
+    .whatsapp {
+        right: 12px;
+        bottom: 15px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        animation-duration:.01ms !important;
+        animation-iteration-count:1 !important;
+        transition-duration:.01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        ST. MARY'S BUJUUKO
+        <span>SECONDARY SCHOOL</span>
+    </div>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <nav id="navbar">
+        <a href="item.html">HOME</a>
+        <a href="about.html" class="active">ABOUT</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="academics.html">ACADEMICS</a>
+        <a href="admission.html">ADMISSIONS</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="us.html" class="apply">JOIN OUR SCHOOL</a>
+    </nav>
+
+</header>
+
+<!-- BANNER -->
+
+<section class="banner">
+
+    <div class="banner-content">
+
+        <small>DISCOVER WHO WE ARE</small>
+
+        <h1>ABOUT OUR SCHOOL</h1>
+
+        <p>
+            Discover our commitment to education, character development
+            and inspiring young people to work towards a brighter future.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- INTRODUCTION -->
+
+<section class="introduction">
+
+    <div class="intro-image"></div>
+
+    <div class="intro-text">
+
+        <small>WELCOME TO OUR SCHOOL</small>
+
+        <h2>Building Knowledge. Shaping Character. Inspiring Futures.</h2>
+
+        <p>
+            St. Mary's Kitende Secondary School is presented here as
+            a place where young people can pursue knowledge, discover
+            their potential and prepare for the opportunities ahead.
+        </p>
+
+        <p>
+            We believe that education goes beyond classroom learning.
+            It also involves developing confidence, discipline,
+            responsibility, respect and the ability to contribute
+            positively to society.
+        </p>
+
+        <p>
+            Our goal is to encourage every learner to approach
+            education with determination, curiosity and a desire
+            to achieve meaningful goals.
+        </p>
+
+        <a href="admission.html" class="btn gold-btn">
+            EXPLORE ADMISSIONS
+        </a>
+
+    </div>
+
+</section>
+
+<!-- SCHOOL MESSAGE -->
+
+<section class="school-message">
+
+    <h2>
+        Education Is More Than Passing Examinations.
+        <span>It Is Preparing for Life.</span>
+    </h2>
+
+    <p>
+        Every learner deserves an opportunity to grow academically,
+        socially and personally. We recognise the importance of
+        encouraging young people to become responsible individuals
+        who can make a positive difference in their communities.
+    </p>
+
+</section>
+
+<!-- VISION AND MISSION -->
+
+<section class="vision-section">
+
+    <div class="section-heading">
+
+        <small>OUR PURPOSE</small>
+
+        <h2>Our Vision and Mission</h2>
+
+        <p>
+            The principles that guide our educational philosophy
+            and our commitment to learner development.
+        </p>
+
+    </div>
+
+    <div class="vision-grid">
+
+        <div class="vision-card">
+
+            <div class="vision-icon">🌟</div>
+
+            <h3>Our Vision</h3>
+
+            <p>
+                To inspire learners to become knowledgeable,
+                responsible and confident individuals who can
+                pursue their ambitions and contribute positively
+                to the development of society.
+            </p>
+
+        </div>
+
+        <div class="vision-card">
+
+            <div class="vision-icon">🎯</div>
+
+            <h3>Our Mission</h3>
+
+            <p>
+                To promote meaningful education, good character,
+                personal development and a learning environment
+                that encourages learners to discover their
+                potential and work towards excellence.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CORE VALUES -->
+
+<section class="values">
+
+    <div class="section-heading">
+
+        <small>WHAT WE STAND FOR</small>
+
+        <h2>Our Core Values</h2>
+
+        <p>
+            Positive values help shape learners into
+            responsible and respectful members of society.
+        </p>
+
+    </div>
+
+    <div class="values-grid">
+
+        <div class="value-card">
+            <div class="icon">📚</div>
+            <h3>Excellence</h3>
+            <p>
+                Encouraging commitment, determination
+                and continuous improvement.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="icon">🤝</div>
+            <h3>Respect</h3>
+            <p>
+                Promoting kindness, understanding
+                and consideration for others.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="icon">⭐</div>
+            <h3>Integrity</h3>
+            <p>
+                Encouraging honesty, trustworthiness
+                and responsible behaviour.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="icon">🌱</div>
+            <h3>Discipline</h3>
+            <p>
+                Developing self-control, responsibility
+                and positive habits.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="icon">💡</div>
+            <h3>Innovation</h3>
+            <p>
+                Supporting curiosity, creativity
+                and independent thinking.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="icon">🌍</div>
+            <h3>Responsibility</h3>
+            <p>
+                Preparing learners to contribute
+                positively to their communities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STUDENT DEVELOPMENT -->
+
+<section class="development">
+
+    <div class="development-grid">
+
+        <div class="development-image"></div>
+
+        <div class="development-text">
+
+            <small style="color:#a27a20;font-weight:800;letter-spacing:3px;">
+                BEYOND THE CLASSROOM
+            </small>
+
+            <h2>Developing the Whole Learner</h2>
+
+            <p>
+                Education should help learners discover their abilities,
+                build confidence and prepare for the challenges
+                and opportunities of tomorrow.
+            </p>
+
+            <p>
+                We recognise the importance of supporting young people
+                in different areas of their development.
+            </p>
+
+            <ul class="development-list">
+
+                <li><span>✓</span> Academic development</li>
+                <li><span>✓</span> Leadership and responsibility</li>
+                <li><span>✓</span> Talent and creativity</li>
+                <li><span>✓</span> Personal confidence</li>
+                <li><span>✓</span> Good character and discipline</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PARENTS -->
+
+<section class="parents">
+
+    <h2>
+        Dear Parent, Your Child's Future
+        <span>Deserves a Great Beginning.</span>
+    </h2>
+
+    <p>
+        Choosing a secondary school is an important decision.
+        It is an investment in your child's education, personal growth
+        and future ambitions. We invite you to learn more about
+        St. Mary's Kitende Secondary School and explore the
+        educational opportunities available.
+    </p>
+
+    <a href="admission.html" class="btn gold-btn">
+        ENQUIRE ABOUT ADMISSION
+    </a>
+
+    <a href="contact.html" class="btn white-btn">
+        CONTACT OUR SCHOOL
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div>
+
+            <h3>ST. MARY'S BUJUUKO</h3>
+
+            <p>
+                SECONDARY SCHOOL
+                <br><br>
+                Nurturing excellence, building character
+                and inspiring future leaders.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>QUICK LINKS</h3>
+
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="academics.html">Academics</a>
+            <a href="admission.html">Admissions</a>
+
+        </div>
+
+        <div>
+
+            <h3>CONTACT DETAILS</h3>
+
+            <p>Location: bujuuko, Uganda</p>
+            <p>Phone: Add school phone</p>
+            <p>Email: Add school email</p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 St. Mary's bujuuko Secondary School.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<!-- WHATSAPP -->
+
+<a class="whatsapp"
+   href="https://wa.me/256000000000?text=Hello%20St.%20Mary's%20Kitende.%20I%20would%20like%20to%20learn%20more%20about%20your%20school."
+   target="_blank"
+   rel="noopener">
+
+    ☎ Chat With Us
+
+</a>
+
+<!-- BACK TO TOP -->
+
+<button id="backToTop" onclick="scrollToTop()">
+    ↑ Back to Top
+</button>
+
+<script>
+
+function toggleMenu() {
+    document.getElementById("navbar").classList.toggle("active");
+}
+
+document.querySelectorAll("#navbar a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navbar").classList.remove("active");
+    });
+});
+
+window.addEventListener("scroll", function() {
+
+    const button = document.getElementById("backToTop");
+
+    button.style.display =
+        window.scrollY > 300 ? "block" : "none";
+
+});
+
+function scrollToTop() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,710 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | St. Mary's Kitende Secondary School</title>
+
+<style>
+:root {
+    --blue: #123b70;
+    --dark: #071d3b;
+    --gold: #e8c66a;
+    --light: #eef3fa;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: #172b46;
+}
+
+/* HEADER */
+header {
+    background: var(--dark);
+    color: white;
+    padding: 16px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,.2);
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--gold);
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    color: white;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* MOVING HERO BACKGROUND */
+.gallery-hero {
+    min-height: 470px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    background: var(--dark);
+}
+
+.slides {
+    position: absolute;
+    inset: 0;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: changeImage 20s infinite;
+}
+
+.slide:nth-child(1) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.22\ AM\ \(1\).jpeg");
+    animation-delay: 0s;
+}
+
+.slide:nth-child(2) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.22\ AM\ \(4\).jpeg");
+    animation-delay: 5s;
+}
+
+.slide:nth-child(3) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.23\ AM\ \(4\).jpeg");
+    animation-delay: 10s;
+}
+
+.slide:nth-child(4) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.23\ AM\ \(6\).jpeg");
+    animation-delay: 15s;
+}
+
+@keyframes changeImage {
+    0% { opacity: 0; transform: scale(1); }
+    5% { opacity: 1; }
+    23% { opacity: 1; transform: scale(1.08); }
+    28% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(7,29,59,.9),
+        rgba(18,59,112,.55)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 40px 20px;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 720px;
+    margin: auto;
+}
+
+.gold-line {
+    width: 90px;
+    height: 5px;
+    background: var(--gold);
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* INTRODUCTION */
+.intro {
+    text-align: center;
+    padding: 65px 8% 30px;
+}
+
+.intro h2 {
+    font-size: 34px;
+    color: var(--blue);
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    color: #53657a;
+}
+
+/* GALLERY FILTERS */
+.gallery-section {
+    padding: 35px 6% 80px;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0 35px;
+}
+
+.filter-btn {
+    border: 2px solid var(--blue);
+    padding: 11px 23px;
+    border-radius: 30px;
+    background: transparent;
+    color: var(--blue);
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--blue);
+    color: white;
+}
+
+/* GALLERY GRID */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery-item {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 22px rgba(0,0,0,.12);
+    cursor: pointer;
+    background: #dce5f0;
+    animation: appear .5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.gallery-item.hide {
+    display: none;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.12);
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 35px 18px 18px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    background: linear-gradient(transparent, rgba(7,29,59,.9));
+}
+
+/* IMAGE VIEWER */
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(0,0,0,.94);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.lightbox.show {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.close-lightbox {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 42px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+/* GOLD MESSAGE */
+.message {
+    background: linear-gradient(120deg, #071d3b, #123b70, #071d3b);
+    background-size: 200% 200%;
+    animation: moveGradient 8s ease infinite;
+    color: white;
+    text-align: center;
+    padding: 65px 8%;
+}
+
+@keyframes moveGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.message h2 {
+    color: var(--gold);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.message p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    background: #041329;
+    color: white;
+    padding: 45px 7% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 17px;
+}
+
+footer p,
+footer a {
+    color: #d3ddeb;
+    text-decoration: none;
+    line-height: 2;
+    font-size: 14px;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #29415e;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #20c767;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    border-radius: 40px;
+    font-weight: bold;
+    z-index: 100;
+    box-shadow: 0 5px 15px rgba(0,0,0,.25);
+    transition: .3s;
+}
+
+.whatsapp:hover {
+    transform: translateY(-5px);
+}
+
+/* BACK TO TOP */
+.top-btn {
+    position: fixed;
+    bottom: 90px;
+    right: 28px;
+    background: var(--gold);
+    color: var(--dark);
+    border: none;
+    border-radius: 50%;
+    width: 43px;
+    height: 43px;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    z-index: 100;
+}
+
+/* MOBILE */
+@media(max-width: 850px) {
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--dark);
+        flex-direction: column;
+        padding: 25px;
+        gap: 22px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 250px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro h2 {
+        font-size: 27px;
+    }
+
+    .gallery-hero {
+        min-height: 380px;
+    }
+
+    .whatsapp {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        ST. MARY'S KITENDE
+        <span>SECONDARY SCHOOL</span>
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <nav id="navigation">
+        <a href="item.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="gallery-hero">
+    <div class="slides">
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1>Our School Gallery</h1>
+        <div class="gold-line"></div>
+        <p>
+            Every picture tells a story. Explore moments of learning,
+            creativity, friendship and student life at St. Mary's Kitende.
+        </p>
+    </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+    <h2>Memories That Inspire Excellence</h2>
+    <div class="gold-line"></div>
+    <p>
+        Discover the experiences and activities that make school life
+        special. Explore our gallery and celebrate the journey of learning,
+        personal growth and achievement.
+    </p>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+
+    <div class="filters">
+        <button class="filter-btn active" onclick="filterGallery('all', this)">All Photos</button>
+        <button class="filter-btn" onclick="filterGallery('learning', this)">Learning</button>
+        <button class="filter-btn" onclick="filterGallery('students', this)">Student Life</button>
+        <button class="filter-btn" onclick="filterGallery('activities', this)">Activities</button>
+        <button class="filter-btn" onclick="filterGallery('campus', this)">Campus</button>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item" data-category="learning" onclick="openImage(this)">
+            <img src="WhatsApp Image 2026-12-18 at 10.59.22 AM (4).jpeg" alt="Students learning in a classroom">
+            <div class="image-caption">Learning and Education</div>
+        </div>
+
+        <div class="gallery-item" data-category="students" onclick="openImage(this)">
+            <img src="WhatsApp Image 2026-12-18 at 10.59.23 AM (6).jpeg" alt="Students together">
+            <div class="image-caption">Student Life</div>
+        </div>
+
+        <div class="gallery-item" data-category="activities" onclick="openImage(this)">
+            <img src="WhatsApp Image 2026-12-18 at 10.59.23 AM (5).jpeg" alt="Graduation celebration">
+            <div class="image-caption">Celebrating Achievement</div>
+        </div>
+
+        <div class="gallery-item" data-category="campus" onclick="openImage(this)">
+            <img src="WhatsApp Image 2026-12-18 at 10.59.23 AM (3).jpeg" alt="School building">
+            <div class="image-caption">School Environment</div>
+        </div>
+
+        <div class="gallery-item" data-category="learning" onclick="openImage(this)">
+            <img src="WhatsApp Image 2026-12-18 at 10.59.23 AM (2).jpeg" alt="Students studying">
+            <div class="image-caption">Academic Excellence</div>
+        </div>
+
+        <div class="gallery-item" data-category="activities" onclick="openImage(this)">
+            <img src="WhatsApp Image 2026-12-18 at 10.59.23 AM (1).jpeg" alt="Sports activity">
+            <div class="image-caption">Sports and Fitness</div>
+        </div>
+
+        <div class="gallery-item" data-category="students" onclick="openImage(this)">
+            <img src="WhatsApp Image 2026-12-18 at 10.59.22 AM.jpeg" alt="Friends together">
+            <div class="image-caption">Friendship and Teamwork</div>
+        </div>
+
+        <div class="gallery-item" data-category="learning" onclick="openImage(this)">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=85" alt="Student studying">
+            <div class="image-caption">Discovering Knowledge</div>
+        </div>
+
+        <div class="gallery-item" data-category="campus" onclick="openImage(this)">
+            <img src="WhatsApp Image 2026-12-18 at 10.59.22 AM.jpeg" alt="Books and learning materials">
+            <div class="image-caption">A Love for Learning</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- IMAGE VIEWER -->
+<div class="lightbox" id="lightbox" onclick="closeImage(event)">
+    <button class="close-lightbox" onclick="closeImage()">×</button>
+    <img id="lightboxImage" src="" alt="Enlarged gallery photograph">
+</div>
+
+<!-- MESSAGE -->
+<section class="message">
+    <h2>Creating Memories. Building Futures.</h2>
+    <p>
+        At St. Mary's Kitende Secondary School, every learning experience
+        is an opportunity to grow, discover talents and prepare for a
+        brighter tomorrow.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-grid">
+
+        <div>
+            <h3>St. Mary's Kitende</h3>
+            <p>
+                Inspiring students through education, character development
+                and a commitment to excellence.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <p><a href="item.html">Home</a></p>
+            <p><a href="about.html">About Us</a></p>
+            <p><a href="academics.html">Academics</a></p>
+            <p><a href="admissions.html">Admissions</a></p>
+            <p><a href="contact.html">Contact Us</a></p>
+        </div>
+
+        <div>
+            <h3>Contact Us</h3>
+            <p>Phone: Add school phone number</p>
+            <p>Email: Add school email</p>
+            <p>Location: Kitende, Uganda</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 St. Mary's Kitende Secondary School. All Rights Reserved.
+    </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/256000000000" target="_blank" rel="noopener">
+    Chat With Us
+</a>
+
+<button class="top-btn" id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navigation").classList.toggle("show");
+}
+
+function filterGallery(category, button) {
+    const items = document.querySelectorAll(".gallery-item");
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    items.forEach(item => {
+        if (category === "all" || item.dataset.category === category) {
+            item.classList.remove("hide");
+        } else {
+            item.classList.add("hide");
+        }
+    });
+}
+
+function openImage(item) {
+    const image = item.querySelector("img");
+    document.getElementById("lightboxImage").src = image.src;
+    document.getElementById("lightbox").classList.add("show");
+}
+
+function closeImage(event) {
+    if (!event || event.target.id === "lightbox" ||
+        event.target.classList.contains("close-lightbox")) {
+        document.getElementById("lightbox").classList.remove("show");
+    }
+}
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        document.getElementById("lightbox").classList.remove("show");
+    }
+});
+
+window.addEventListener("scroll", function() {
+    const button = document.getElementById("topBtn");
+    button.style.display = window.scrollY > 300 ? "block" : "none";
+});
+</script>
+
+</body>
+</html>

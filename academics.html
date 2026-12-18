@@ -1,0 +1,885 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academics | St. Mary's Kitende Secondary School</title>
+
+<style>
+:root {
+    --blue: #123b70;
+    --dark: #071d3b;
+    --gold: #e8c66a;
+    --light: #eef3fa;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: var(--light);
+    color: #172b46;
+}
+
+/* HEADER */
+header {
+    background: var(--dark);
+    color: white;
+    padding: 16px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,.2);
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--gold);
+}
+
+.logo span {
+    display: block;
+    color: white;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO SLIDESHOW */
+.hero {
+    min-height: 490px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    background: var(--dark);
+}
+
+.slides {
+    position: absolute;
+    inset: 0;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: slideShow 20s infinite;
+}
+
+.slide:nth-child(1) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.23\ AM\ \(5\).jpeg");
+    animation-delay: 0s;
+}
+
+.slide:nth-child(2) {
+    background-image: url("https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=2000&q=85");
+    animation-delay: 5s;
+}
+
+.slide:nth-child(3) {
+    background-image: url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=2000&q=85");
+    animation-delay: 10s;
+}
+
+.slide:nth-child(4) {
+    background-image: url("https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=2000&q=85");
+    animation-delay: 15s;
+}
+
+@keyframes slideShow {
+    0% { opacity: 0; transform: scale(1); }
+    5% { opacity: 1; }
+    23% { opacity: 1; transform: scale(1.08); }
+    28% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(7,29,59,.9),
+        rgba(18,59,112,.55)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 40px 20px;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    max-width: 760px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.gold-line {
+    width: 90px;
+    height: 5px;
+    background: var(--gold);
+    border-radius: 10px;
+    margin: 20px auto;
+}
+
+/* INTRODUCTION */
+.intro {
+    text-align: center;
+    padding: 75px 8% 55px;
+}
+
+.intro h2 {
+    color: var(--blue);
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.9;
+    color: #53657a;
+}
+
+/* PROGRAMMES */
+.programmes {
+    padding: 65px 7%;
+    background: white;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: var(--blue);
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #64758a;
+    line-height: 1.7;
+}
+
+.programme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.programme-card {
+    background: var(--light);
+    padding: 35px 25px;
+    border-radius: 15px;
+    border-bottom: 5px solid var(--gold);
+    transition: .4s;
+}
+
+.programme-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.12);
+}
+
+.programme-card .symbol {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.programme-card h3 {
+    color: var(--blue);
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.programme-card p {
+    line-height: 1.8;
+    color: #53657a;
+}
+
+/* SUBJECT DEPARTMENTS */
+.subjects {
+    padding: 75px 7%;
+    background: var(--light);
+}
+
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.subject {
+    background: white;
+    border-radius: 12px;
+    padding: 25px 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.subject:hover {
+    background: var(--blue);
+    color: white;
+    transform: translateY(-5px);
+}
+
+.subject .icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.subject h3 {
+    font-size: 17px;
+}
+
+/* LEARNING IMAGE SECTION */
+.learning {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding: 80px 8%;
+    background: white;
+}
+
+.learning img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.13);
+}
+
+.learning h2 {
+    color: var(--blue);
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.learning p {
+    color: #53657a;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.learning ul {
+    list-style: none;
+}
+
+.learning li {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.learning li::before {
+    content: "✓";
+    color: #c29424;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* STUDENT SUPPORT */
+.support {
+    padding: 75px 7%;
+    background: var(--light);
+}
+
+.support-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.support-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: .3s;
+}
+
+.support-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(0,0,0,.1);
+}
+
+.support-card span {
+    font-size: 40px;
+}
+
+.support-card h3 {
+    color: var(--blue);
+    margin: 17px 0;
+}
+
+.support-card p {
+    color: #53657a;
+    line-height: 1.8;
+}
+
+/* MOTIVATION */
+.motivation {
+    padding: 75px 8%;
+    text-align: center;
+    color: white;
+    background: linear-gradient(120deg, #071d3b, #123b70, #071d3b);
+    background-size: 200% 200%;
+    animation: gradientMove 8s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.motivation h2 {
+    color: var(--gold);
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.motivation p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+}
+
+/* ADMISSIONS CTA */
+.admissions {
+    text-align: center;
+    padding: 70px 8%;
+    background: white;
+}
+
+.admissions h2 {
+    color: var(--blue);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.admissions p {
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto auto 25px;
+    color: #53657a;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.cta-btn:hover {
+    background: var(--blue);
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* FOOTER */
+footer {
+    background: #041329;
+    color: white;
+    padding: 45px 7% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 17px;
+}
+
+footer p,
+footer a {
+    color: #d3ddeb;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 2;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #29415e;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 100;
+    padding: 15px 20px;
+    border-radius: 35px;
+    background: #20c767;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+/* BACK TO TOP */
+.top-btn {
+    position: fixed;
+    bottom: 90px;
+    right: 28px;
+    width: 43px;
+    height: 43px;
+    border: none;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--dark);
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    z-index: 100;
+}
+
+/* RESPONSIVE */
+@media(max-width: 850px) {
+    .menu-btn { display: block; }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--dark);
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    nav.show { display: flex; }
+
+    .programme-grid,
+    .support-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .subject-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .learning {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+    .programme-grid,
+    .support-grid,
+    .subject-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero { min-height: 390px; }
+
+    .intro h2,
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .learning img {
+        height: 280px;
+    }
+
+    .whatsapp {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        ST. MARY'S KITENDE
+        <span>SECONDARY SCHOOL</span>
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <nav id="navigation">
+        <a href="item.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="academics.html" class="active">Academics</a>
+        <a href="admission.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="slides">
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>Academic Excellence</h1>
+        <div class="gold-line"></div>
+        <p>
+            Inspiring curiosity, developing knowledge and empowering
+            students to reach their full academic potential.
+        </p>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="intro">
+    <h2>Education That Opens Doors</h2>
+    <div class="gold-line"></div>
+    <p>
+        We believe that education is a powerful foundation for a successful
+        future. Our academic approach aims to encourage critical thinking,
+        creativity, discipline and a lifelong love of learning.
+    </p>
+</section>
+
+<!-- ACADEMIC PROGRAMMES -->
+<section class="programmes">
+    <div class="section-heading">
+        <h2>Our Academic Programmes</h2>
+        <div class="gold-line"></div>
+        <p>Learning pathways designed to support students at different stages.</p>
+    </div>
+
+    <div class="programme-grid">
+
+        <div class="programme-card">
+            <div class="symbol">📘</div>
+            <h3>Ordinary Level</h3>
+            <p>
+                A strong foundation in essential subjects, helping learners
+                develop knowledge, confidence and important study skills.
+            </p>
+        </div>
+
+        <div class="programme-card">
+            <div class="symbol">🎓</div>
+            <h3>Advanced Level</h3>
+            <p>
+                Opportunities for deeper subject learning and preparation
+                for further education and future career pathways.
+            </p>
+        </div>
+
+        <div class="programme-card">
+            <div class="symbol">💡</div>
+            <h3>Practical Learning</h3>
+            <p>
+                Learning experiences that encourage problem-solving,
+                creativity and the application of classroom knowledge.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SUBJECTS -->
+<section class="subjects">
+    <div class="section-heading">
+        <h2>Explore Our Subjects</h2>
+        <div class="gold-line"></div>
+        <p>A broad range of learning areas to develop knowledge and skills.</p>
+    </div>
+
+    <div class="subject-grid">
+
+        <div class="subject">
+            <div class="icon">➗</div>
+            <h3>Mathematics</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">🔬</div>
+            <h3>Biology</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">⚗️</div>
+            <h3>Chemistry</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">⚡</div>
+            <h3>Physics</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">🌍</div>
+            <h3>Geography</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">📖</div>
+            <h3>English</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">🏛️</div>
+            <h3>History</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">💻</div>
+            <h3>Computer Studies</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">📊</div>
+            <h3>Economics</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">💼</div>
+            <h3>Entrepreneurship</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">🗣️</div>
+            <h3>Languages</h3>
+        </div>
+
+        <div class="subject">
+            <div class="icon">🎨</div>
+            <h3>Creative Learning</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- LEARNING APPROACH -->
+<section class="learning">
+
+    <img
+        src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1100&q=85"
+        alt="Students learning in a classroom">
+
+    <div>
+        <h2>Learning Beyond the Classroom</h2>
+
+        <p>
+            Education is more than reading books and passing examinations.
+            It is about developing the knowledge, confidence and skills
+            needed to contribute positively to society.
+        </p>
+
+        <ul>
+            <li>Encouraging independent thinking</li>
+            <li>Developing communication skills</li>
+            <li>Promoting creativity and innovation</li>
+            <li>Building confidence and responsibility</li>
+            <li>Encouraging teamwork and collaboration</li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- STUDENT SUPPORT -->
+<section class="support">
+    <div class="section-heading">
+        <h2>Supporting Every Learner</h2>
+        <div class="gold-line"></div>
+        <p>Creating an environment where learners can develop their abilities.</p>
+    </div>
+
+    <div class="support-grid">
+
+        <div class="support-card">
+            <span>👨‍🏫</span>
+            <h3>Teaching and Guidance</h3>
+            <p>
+                Supportive teaching approaches that encourage understanding,
+                participation and continuous learning.
+            </p>
+        </div>
+
+        <div class="support-card">
+            <span>📚</span>
+            <h3>Study Culture</h3>
+            <p>
+                Encouraging good study habits, reading, preparation
+                and responsible learning.
+            </p>
+        </div>
+
+        <div class="support-card">
+            <span>🌟</span>
+            <h3>Personal Development</h3>
+            <p>
+                Supporting confidence, discipline, positive values
+                and the discovery of individual talents.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- MOTIVATION -->
+<section class="motivation">
+    <h2>Dream Big. Learn More. Achieve More.</h2>
+    <div class="gold-line"></div>
+    <p>
+        Every lesson is a step towards opportunity. Every challenge is a
+        chance to grow. Together, we can build a future filled with
+        knowledge, confidence and achievement.
+    </p>
+</section>
+
+<!-- ADMISSIONS -->
+<section class="admissions">
+    <h2>Begin Your Academic Journey With Us</h2>
+    <p>
+        Discover more about joining St. Mary's Kitende Secondary School.
+        Contact the school to learn about available classes, entry
+        requirements and the admissions process.
+    </p>
+
+    <a href="admission.html" class="cta-btn">Explore Admissions →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-grid">
+
+        <div>
+            <h3>St. Mary's Kitende</h3>
+            <p>
+                Inspiring learning, nurturing talent and preparing
+                students for a brighter future.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <p><a href="item.html">Home</a></p>
+            <p><a href="about.html">About Us</a></p>
+            <p><a href="gallery.html">Gallery</a></p>
+            <p><a href="admission.html">Admissions</a></p>
+            <p><a href="contact.html">Contact Us</a></p>
+        </div>
+
+        <div>
+            <h3>Contact Information</h3>
+            <p>Phone: Add school phone number</p>
+            <p>Email: Add school email</p>
+            <p>Location: Kitende, Uganda</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 St. Mary's Kitende Secondary School. All Rights Reserved.
+    </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/256000000000" target="_blank" rel="noopener">
+    Chat With Us
+</a>
+
+<button class="top-btn" id="topBtn"
+onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navigation").classList.toggle("show");
+}
+
+window.addEventListener("scroll", function() {
+    const button = document.getElementById("topBtn");
+    button.style.display = window.scrollY > 300 ? "block" : "none";
+});
+</script>
+
+</body>
+</html>

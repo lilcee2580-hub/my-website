@@ -1,0 +1,750 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St. Mary's bujuuko | Contact Us</title>
+
+<style>
+:root {
+    --blue: #123b70;
+    --dark: #071d3b;
+    --gold: #e8c66a;
+    --light: #eef3fa;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: #25344a;
+}
+
+header {
+    background: var(--dark);
+    color: white;
+    padding: 16px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px #0003;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    color: white;
+    cursor: pointer;
+}
+
+/* HERO SLIDESHOW */
+
+.hero {
+    height: 430px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: slideshow 20s infinite;
+    transform: scale(1.08);
+}
+
+.slide:nth-child(1) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.23\ AM\ \(4\).jpeg");
+}
+
+.slide:nth-child(2) {
+    background-image: url("WhatsApp\ Image\ 2026-12-18\ at\ 10.59.22\ AM\ \(3\).jpeg");
+    animation-delay: 5s;
+}
+
+.slide:nth-child(3) {
+    background-image: url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+    animation-delay: 10s;
+}
+
+.slide:nth-child(4) {
+    background-image: url("https://images.unsplash.com/photo-1427504494785-3a9ca7044f45");
+    animation-delay: 15s;
+}
+
+@keyframes slideshow {
+    0% { opacity: 0; transform: scale(1); }
+    8% { opacity: 1; }
+    25% { opacity: 1; transform: scale(1.12); }
+    33% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, #071d3be8, #123b707c);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    line-height: 1.7;
+    margin: auto;
+}
+
+.gold-line {
+    width: 85px;
+    height: 4px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+/* GENERAL */
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    color: var(--blue);
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    line-height: 1.7;
+}
+
+/* CONTACT CARDS */
+
+.contact-section {
+    padding: 75px 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.contact-card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #0000000d;
+    transition: .3s;
+    border-bottom: 4px solid var(--gold);
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+}
+
+.contact-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.contact-card a {
+    color: var(--blue);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CONTACT FORM */
+
+.form-section {
+    padding: 70px 0;
+    background: white;
+}
+
+.form-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.form-info {
+    background: var(--dark);
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.form-info h2 {
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.form-info p {
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.contact-form {
+    background: var(--light);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.contact-form h2 {
+    color: var(--blue);
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd5e1;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--blue);
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.submit-btn {
+    margin-top: 18px;
+    background: var(--blue);
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.submit-btn:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+/* GPS MAP */
+
+.map-section {
+    padding: 75px 0;
+    background: #e6edf7;
+}
+
+.map-box {
+    background: white;
+    padding: 12px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px #0002;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 430px;
+    border: 0;
+    border-radius: 10px;
+}
+
+.map-actions {
+    text-align: center;
+    padding: 22px 10px 12px;
+}
+
+.map-actions p {
+    margin-bottom: 15px;
+}
+
+.map-btn {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    transition: .3s;
+}
+
+.map-btn:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+/* MESSAGE */
+
+.message {
+    padding: 65px 15px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(120deg, #071d3b, #123b70, #0a5585);
+    background-size: 300% 300%;
+    animation: gradient 8s ease infinite;
+}
+
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.message h2 {
+    color: var(--gold);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.message p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #04152c;
+    color: white;
+    padding: 45px 7% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+footer p,
+footer a {
+    color: #d5deea;
+    text-decoration: none;
+    line-height: 2;
+    font-size: 14px;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    border-top: 1px solid #ffffff2b;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* FLOATING BUTTONS */
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #20c76a;
+    color: white;
+    padding: 15px 19px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 999;
+    box-shadow: 0 4px 15px #0003;
+}
+
+.top-btn {
+    position: fixed;
+    bottom: 90px;
+    right: 28px;
+    background: var(--gold);
+    color: var(--dark);
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 43px;
+    text-decoration: none;
+    font-size: 22px;
+    z-index: 999;
+}
+
+/* MOBILE */
+
+@media(max-width: 850px) {
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: var(--dark);
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .contact-grid,
+    .form-layout,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .map-box iframe {
+        height: 330px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ST. MARY'S BUJUUKO</div>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <nav id="navigation">
+        <a href="item.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="academics.html">Academics</a>
+        <a href="admission.html">Admissions</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="slide"></div>
+    <div class="slide"></div>
+    <div class="slide"></div>
+    <div class="slide"></div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1>Contact Our School</h1>
+        <div class="gold-line"></div>
+        <p>
+            We welcome parents, guardians and students.
+            Get in touch with St. Mary's Kitende Secondary School
+            and let us help you with your enquiries.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT DETAILS -->
+
+<section class="contact-section">
+<div class="container">
+
+    <div class="section-title">
+        <h2>We Are Here For You</h2>
+        <p>Reach out to us using the contact information below.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h3>Our Location</h3>
+            <p>Kitende, Uganda</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h3>Call Our School</h3>
+            <p>Replace with the school's official phone number.</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">✉️</div>
+            <h3>Email Us</h3>
+            <p>Replace with the school's official email address.</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CONTACT FORM -->
+
+<section class="form-section">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Send Us An Enquiry</h2>
+        <p>Have a question about admissions or school programmes? Send us a message.</p>
+    </div>
+
+    <div class="form-layout">
+
+        <div class="form-info">
+            <h2>Let's Talk About Your Child's Future</h2>
+
+            <p>
+                Choosing the right school is an important decision.
+                Our school team welcomes your questions and enquiries.
+            </p>
+
+            <p>🎓 Admissions enquiries</p>
+            <p>📚 Academic information</p>
+            <p>👨‍👩‍👧 Parent and guardian enquiries</p>
+            <p>🤝 General school information</p>
+        </div>
+
+        <form class="contact-form" onsubmit="sendMessage(event)">
+            <h2>Write To Us</h2>
+
+            <label>Your Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Your Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+            <label>Your Email Address (Optional)</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label>What Is Your Enquiry About?</label>
+            <select id="subject" required>
+                <option value="">Select an enquiry</option>
+                <option>Admissions</option>
+                <option>Academics</option>
+                <option>School Information</option>
+                <option>Other</option>
+            </select>
+
+            <label>Your Message</label>
+            <textarea id="messageText" placeholder="Write your message here..." required></textarea>
+
+            <button type="submit" class="submit-btn">Send Enquiry</button>
+        </form>
+
+    </div>
+</div>
+</section>
+
+<!-- GPS MAP -->
+
+<section class="map-section">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Find Us On The Map</h2>
+        <p>Explore the Kitende area and get directions to our school.</p>
+    </div>
+
+    <div class="map-box">
+
+        <iframe
+            src="https://www.google.com/maps?q=bujuuko,Uganda&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+        </iframe>
+
+        <div class="map-actions">
+            <p><strong>St. Mary's bujuuko Secondary School</strong><br>
+            bujuuko, Uganda</p>
+
+            <a class="map-btn"
+               href="https://www.google.com/maps/search/?api=1&query=St+Mary%27s+bujuuko+Secondary+School+Uganda"
+               target="_blank"
+               rel="noopener">
+                📍 Get Directions
+            </a>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- MESSAGE -->
+
+<section class="message">
+    <h2>Your Child's Future Matters</h2>
+    <p>
+        Every great journey begins with a conversation.
+        Contact St. Mary's Kitende Secondary School today
+        and take the next step towards your child's educational future.
+    </p>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="footer-grid">
+
+    <div>
+        <h3>ST. MARY'S KITENDE</h3>
+        <p>Committed to learning, discipline and the development of responsible future leaders.</p>
+    </div>
+
+    <div>
+        <h3>Quick Links</h3>
+        <p><a href="item.html">Home</a></p>
+        <p><a href="about.html">About Us</a></p>
+        <p><a href="academics.html">Academics</a></p>
+        <p><a href="admission.html">Admissions</a></p>
+        <p><a href="gallery.html">Gallery</a></p>
+    </div>
+
+    <div>
+        <h3>Contact Information</h3>
+        <p>📍 bujuuko, Uganda</p>
+        <p>📞 Add official school phone</p>
+        <p>✉️ Add official school email</p>
+    </div>
+
+</div>
+
+<div class="copyright">
+    © 2026 St. Mary's bujuuko Secondary School. All Rights Reserved.
+</div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+
+<a class="whatsapp"
+   href="https://wa.me/256000000000"
+   target="_blank"
+   rel="noopener">
+   Chat With Us
+</a>
+
+<a href="#" class="top-btn">↑</a>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navigation").classList.toggle("show");
+}
+
+function sendMessage(event) {
+    event.preventDefault();
+
+    const schoolNumber = "256000000000"; // Replace with official WhatsApp number
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const email = document.getElementById("email").value || "Not provided";
+    const subject = document.getElementById("subject").value;
+    const message = document.getElementById("messageText").value;
+
+    const text =
+        "NEW SCHOOL ENQUIRY%0A" +
+        "Name: " + encodeURIComponent(name) + "%0A" +
+        "Phone: " + encodeURIComponent(phone) + "%0A" +
+        "Email: " + encodeURIComponent(email) + "%0A" +
+        "Subject: " + encodeURIComponent(subject) + "%0A" +
+        "Message: " + encodeURIComponent(message);
+
+    window.open(
+        "https://wa.me/" + schoolNumber + "?text=" + text,
+        "_blank"
+    );
+}
+</script>
+
+</body>
+</html>

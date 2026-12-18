@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St. Mary's Kitende - Joining Certificate</title>
+
+<style>
+:root {
+    --blue: #123b70;
+    --dark: #071d3b;
+    --gold: #d9b653;
+    --light: #eef3fa;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, serif;
+}
+
+body {
+    background: #e9edf3;
+    padding: 30px 15px;
+    color: var(--dark);
+}
+
+.actions {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+button {
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+.certificate {
+    background: white;
+    max-width: 950px;
+    margin: auto;
+    padding: 15px;
+    border: 8px double var(--blue);
+    box-shadow: 0 5px 25px #0002;
+}
+
+.inner {
+    border: 2px solid var(--gold);
+    padding: 45px 55px;
+    min-height: 900px;
+    position: relative;
+    text-align: center;
+}
+
+.school-name {
+    font-family: Arial, sans-serif;
+    color: var(--blue);
+    font-size: 29px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.school-address {
+    font-family: Arial, sans-serif;
+    margin-top: 8px;
+    font-size: 13px;
+    color: #555;
+}
+
+.crest {
+    width: 90px;
+    height: 90px;
+    border: 3px solid var(--gold);
+    border-radius: 50%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    color: var(--blue);
+}
+
+.line {
+    width: 70%;
+    height: 2px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+h1 {
+    color: var(--blue);
+    font-size: 38px;
+    letter-spacing: 3px;
+    margin: 15px 0;
+}
+
+.subtitle {
+    font-size: 19px;
+    color: #9b7725;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.intro {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.student-name {
+    font-size: 27px;
+    color: var(--blue);
+    font-weight: bold;
+    border-bottom: 2px dotted var(--gold);
+    padding: 8px 15px;
+    display: inline-block;
+    min-width: 70%;
+    margin: 10px 0 20px;
+}
+
+.details {
+    text-align: left;
+    max-width: 650px;
+    margin: 20px auto;
+    font-size: 16px;
+    line-height: 2.5;
+}
+
+.details span {
+    font-weight: bold;
+    color: var(--blue);
+}
+
+.statement {
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 25px 0;
+}
+
+.signatures {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-top: 65px;
+}
+
+.signature {
+    border-top: 1px solid var(--dark);
+    padding-top: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.stamp {
+    width: 115px;
+    height: 115px;
+    border: 2px dashed var(--gold);
+    border-radius: 50%;
+    margin: 35px auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #99751e;
+    font-size: 12px;
+    font-weight: bold;
+    transform: rotate(-12deg);
+}
+
+.certificate-number {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+}
+
+.motto {
+    color: #99751e;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+@media(max-width: 600px) {
+    .inner {
+        padding: 35px 15px;
+    }
+
+    .school-name {
+        font-size: 21px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .student-name {
+        font-size: 20px;
+    }
+
+    .signatures {
+        gap: 20px;
+    }
+
+    .details {
+        font-size: 14px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .actions {
+        display: none;
+    }
+
+    .certificate {
+        box-shadow: none;
+        max-width: none;
+        width: 100%;
+    }
+
+    @page {
+        size: A4 portrait;
+        margin: 8mm;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="actions">
+    <button onclick="window.print()">🖨️ Print Certificate</button>
+    <button onclick="window.location.href='admission.html'">Back to Admissions</button>
+</div>
+
+<div class="certificate">
+<div class="inner">
+
+    <div class="certificate-number">
+        Certificate No: SMK/________
+    </div>
+
+    <div class="school-name">
+        ST. MARY'S BUJUUKO<br>
+        SECONDARY SCHOOL
+    </div>
+
+    <p class="school-address">
+        bujuuko, Uganda
+    </p>
+
+    <div class="crest">🎓</div>
+
+    <div class="line"></div>
+
+    <h1>JOINING CERTIFICATE</h1>
+
+    <p class="subtitle">
+        Certificate of Admission
+    </p>
+
+    <p class="intro">
+        This is to certify that
+    </p>
+
+    <div class="student-name">
+        STUDENT'S FULL NAME
+    </div>
+
+    <p class="intro">
+        has been officially admitted to St. Mary's Kitende Secondary School
+        to pursue studies under the following details:
+    </p>
+
+    <div class="details">
+        <p><span>Admission Number:</span> __________________________</p>
+        <p><span>Class / Level:</span> _________________________________</p>
+        <p><span>Academic Year:</span> ________________________________</p>
+        <p><span>Programme / Combination:</span> _____________________</p>
+        <p><span>Date of Admission:</span> ____________________________</p>
+    </div>
+
+    <p class="statement">
+        We welcome the student into our school community and encourage
+        a commitment to discipline, hard work, respect and academic excellence.
+        We look forward to supporting their educational journey.
+    </p>
+
+    <div class="signatures">
+
+        <div class="signature">
+            Headteacher's Signature
+            <br><br>
+            Name: __________________
+            <br><br>
+            Date: __________________
+        </div>
+
+        <div class="signature">
+            Admissions Officer's Signature
+            <br><br>
+            Name: __________________
+            <br><br>
+            Date: __________________
+        </div>
+
+    </div>
+
+    <div class="stamp">
+        OFFICIAL<br>SCHOOL STAMP
+    </div>
+
+    <div class="line"></div>
+
+    <p class="motto">
+        "Education, Discipline, Excellence and Service"
+    </p>
+
+</div>
+</div>
+
+</body>
+</html>
